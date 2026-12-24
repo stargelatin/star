@@ -42,4 +42,4 @@ Recommended size: 1200–1400 px wide JPEG. Thumbnails can be 400 px wide. If th
 
 ## Publishing
 
-GitHub Pages is configured on the `main` branch (root directory). Pushing to `main` automatically updates the live site.
+GitHub Pages is configured to deploy from branch `arena/485ca5c9-star` (root directory `/`). Pushing updates to that branch automatically rebuilds the live site at https://gnecom2003-spec.github.io/star/.
